@@ -186,8 +186,5 @@ Bug reports and feature requests: please open an issue using the templates. Pull
 - PCAP analysis module
 - "Case" mode: bundle a full triage into one dated report folder
 
-## Credits
-
-Original **Sooty** by **Connor Jackson ([@TheresAFewConors](https://github.com/TheresAFewConors))** and its contributors — including Aaron J Copley (Proofpoint decoder), James Duarte (hash auto-check), Gurulhu (Base64 decoder), AndThenEnteredAlex (urlscan.io), Naveci (Cisco-7, PhishTank, blacklists), Ryan Benson / Obsidian Forensics (Unfurl), Jenetiks, Nikosch86, MrMeeseeks2014, mrn42 (Docker), Nitin Mukesh, Sarthak, Lesander, mrpnkt, Paralax and others. This modernised fork is maintained by **Hilmand**.
 
 sweep-soc is distributed under the **GNU GPL v3** (see `LICENSE`, which retains the original license text). Third-party services (VirusTotal, AbuseIPDB, urlscan.io, HaveIBeenPwned, EmailRep.io, PhishTank, BadIP's, unshorten.me) are used under their own terms — bring your own API keys.
