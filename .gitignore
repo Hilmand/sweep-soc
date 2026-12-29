@@ -1,0 +1,16 @@
+config.yaml
+data/
+output/*
+!output/.gitignore
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
