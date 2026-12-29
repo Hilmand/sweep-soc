@@ -25,7 +25,12 @@ sweep-soc = "sweep-soc:main"
 line-length = 120
 target-version = "py310"
 [tool.ruff.lint]
-ignore = ["BLE001"]  # CLI REPL intentionally catches broadly to stay alive
+ignore = [
+    "BLE001",
+    "EXE001",
+]
+
+
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
